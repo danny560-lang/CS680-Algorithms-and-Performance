@@ -1,0 +1,67 @@
+[
+  {
+    "name": "quick_sort",
+    "input_size": 100000,
+    "iterations": 5,
+    "mean_ms": 94.0968171999998,
+    "median_ms": 93.44974800001182,
+    "min_ms": 91.64680499998212,
+    "max_ms": 97.88505699998495,
+    "stdev_ms": 2.334336910452824,
+    "peak_memory_mb": 0.7645721435546875,
+    "correct": true,
+    "python": "CPython 3.13.18"
+  },
+  {
+    "name": "merge_sort",
+    "input_size": 100000,
+    "iterations": 5,
+    "mean_ms": 161.1702323999907,
+    "median_ms": 155.7519799999909,
+    "min_ms": 145.6462559999636,
+    "max_ms": 179.51563600001919,
+    "stdev_ms": 15.555045833903897,
+    "peak_memory_mb": 1.5520439147949219,
+    "correct": true,
+    "python": "CPython 3.13.18"
+  },
+  {
+    "name": "heap_sort",
+    "input_size": 100000,
+    "iterations": 5,
+    "mean_ms": 198.0355804000169,
+    "median_ms": 195.36322599998357,
+    "min_ms": 193.87074000002258,
+    "max_ms": 209.6564430000285,
+    "stdev_ms": 6.597083825458051,
+    "peak_memory_mb": 0.7632102966308594,
+    "correct": true,
+    "python": "CPython 3.13.18"
+  },
+  {
+    "name": "built-in sorted()",
+    "input_size": 100000,
+    "iterations": 5,
+    "mean_ms": 13.508726200018373,
+    "median_ms": 13.353197000014916,
+    "min_ms": 13.197340000033364,
+    "max_ms": 13.92172600003505,
+    "stdev_ms": 0.3142698218530983,
+    "peak_memory_mb": 1.1443634033203125,
+    "correct": true,
+    "python": "CPython 3.13.18"
+  },
+  {
+    "name": "numpy.sort",
+    "input_size": 100000,
+    "iterations": 5,
+    "mean_ms": 0.6062646000032146,
+    "median_ms": 0.6129310000346777,
+    "min_ms": 0.5581049999818788,
+    "max_ms": 0.6370169999740938,
+    "stdev_ms": 0.030529187561394423,
+    "peak_memory_mb": 0.7655868530273438,
+    "correct": true,
+    "python": "CPython 3.13.18"
+  }
+]
